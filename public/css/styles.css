@@ -746,6 +746,21 @@ img {
   padding-top: 24px;
 }
 
+@media (min-width: 769px) and (max-width: 1024px) {
+  .site-header--home .container {
+    flex-wrap: wrap;
+  }
+
+  .site-header--home .nav-links {
+    flex-wrap: wrap;
+    gap: 8px 12px;
+  }
+
+  .site-header--home .nav-links a {
+    padding: 6px 8px;
+  }
+}
+
 @media (max-width: 768px) {
   h1 {
     font-size: 40px;
@@ -755,10 +770,57 @@ img {
     font-size: 30px;
   }
 
+  h3 {
+    font-size: 20px;
+  }
+
+  .containter {
+    padding: 0 20px;
+  }
+
   .section {
     padding: 64px 0;
   }
 
+  .site-header .container {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+  }
+
+  .site-header--home .container {
+    flex-wrap: wrap;
+  }
+
+  .site-header--home .nav-links {
+    flex-wrap: wrap;
+    gap: 12px 24px;
+  }
+
+  .site-header--home .nav-links a {
+    padding: 6px 8px;
+  }
+
+  .site-header--home .nav-links .btn {
+    margin-left: 0;
+  }
+
+  .hero {
+    padding: 40px 0 64px;
+  }
+
+  .hero-inner {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 32px;
+  }
+
+  .hero-media {
+    width: 100%;
+    flex-shrink: -1;
+    order: -1;
+  }
+  
   .feature-row {
     grid-template-columns: 1fr;
     gap: 32px;
@@ -769,7 +831,7 @@ img {
     order: 0;
   }
 
-  .card-grid {
+  .card-grid, .steps, .playbook-grid, .stats, .team-grid {
     grid-template-columns: repeat(2, 1fr);
   }
 
@@ -778,9 +840,14 @@ img {
     gap: 40px;
   }
 
-  .footer-grid {
-    grid-template-columns: 1fr 1fr;
+  .cta-body {
+    padding: 36px;
   }
+
+  .footer-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
 }
 
 @media (max-width: 480px) {
@@ -788,15 +855,118 @@ img {
     font-size: 34px;
   }
 
-  .card-grid {
+  h2 {
+    font-size: 26px;
+  }
+
+  h3 {
+    font-size: 20px;
+  }
+
+  body {
+    font-size: 16px;
+  }
+
+  .containter {
+    padding: 0 16px;
+  }
+
+  .section {
+    padding: 48px 0;
+  }
+
+  .site-header .container {
+    align-items: flex-start;
+  }
+
+  .site-header--home .nav-links {
+    width: 100%;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+
+  .site-header--home .nav-links a {
+    padding: 4px 0;
+  }
+
+  .hero {
+    padding: 40px 0 48px;
+  }
+
+  .hero-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .hero-actions .btn {
+    width: 100%;
+    text-align: center;
+  }
+
+  .steps, .playbook-grid, .stats, .team-grid, .card-grid, .pricing-grid {
     grid-template-columns: 1fr;
   }
 
+  .step {
+    padding: 24px;
+  }
+
+  .card-body {
+    padding: 20px;
+  }
+
+  .cta-band {
+    border-radius: 16px;
+  }
+
   .cta-body {
-    padding: 32px 24px;
+    padding: 28px 20px;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .cta-body .btn {
+    width: 100%;
+    text-align: center;
+  }
+
+  .cta-band img {
+    aspect-ratio: 16 / 9;
+  }
+
+  .pricing-card {
+    padding: 28px 20px;
+  }
+
+  .price {
+    font-size: 36px;
+  }
+
+  .stat {
+    padding: 24px 20px;
+  }
+
+  .stat-number {
+    font-size: 36px;
+  }
+
+  .contact-aside {
+    padding: 24px;
+  }
+
+  .site-footer {
+    padding: 48px 0 24px;
+    margin-top: 64px;
   }
 
   .footer-grid {
     grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
+  .footer-bottom {
+    margin-top: 32px;
   }
 }
+
