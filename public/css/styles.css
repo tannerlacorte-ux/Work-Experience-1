@@ -406,7 +406,7 @@ img {
 
 .playbook-grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
   gap: 28px;
 }
 
@@ -774,7 +774,7 @@ img {
     font-size: 20px;
   }
 
-  .containter {
+  .container {
     padding: 0 20px;
   }
 
@@ -817,7 +817,7 @@ img {
 
   .hero-media {
     width: 100%;
-    flex-shrink: -1;
+    flex-shrink: 1;
     order: -1;
   }
   
@@ -831,7 +831,7 @@ img {
     order: 0;
   }
 
-  .card-grid, .steps, .playbook-grid, .stats, .team-grid {
+  .card-grid, .steps, .stats, .team-grid {
     grid-template-columns: repeat(2, 1fr);
   }
 
@@ -867,7 +867,7 @@ img {
     font-size: 16px;
   }
 
-  .containter {
+  .container {
     padding: 0 16px;
   }
 
@@ -904,7 +904,7 @@ img {
     text-align: center;
   }
 
-  .steps, .playbook-grid, .stats, .team-grid, .card-grid, .pricing-grid {
+  .steps, .stats, .team-grid, .card-grid, .pricing-grid {
     grid-template-columns: 1fr;
   }
 
@@ -970,3 +970,10 @@ img {
   }
 }
 
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url('../Inter-VariableFont_opsz,wght.woff2') format('woff2');
+}
